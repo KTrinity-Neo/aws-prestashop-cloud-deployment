@@ -24,10 +24,11 @@ The project showcases practical cloud engineering skills, AWS infrastructure dep
 | Amazon RDS | Database management |
 | Amazon VPC | Network infrastructure |
 | Security Groups | Network traffic control |
-| Linux | Server administration |
+| Ubuntu Linux | Server administration |
 | Apache | Web server |
-| PHP | Application runtime |
-| PrestaShop | E-commerce platform |
+| PHP 8.5.4 | Application runtime |
+| PrestaShop 9.2.1 | E-commerce platform |
+| MySQL | Database engine |
 
 ## Repository Structure
 
@@ -35,6 +36,8 @@ The project showcases practical cloud engineering skills, AWS infrastructure dep
 aws-prestashop-cloud-deployment/
 │
 ├── README.md
+├── LICENSE
+│
 ├── documentation/
 ├── screenshots/
 ├── architecture/
@@ -44,7 +47,12 @@ aws-prestashop-cloud-deployment/
 
 ## Project Documentation
 
-Detailed deployment instructions and project information are available in the [documentation](documentation/).
+Detailed deployment instructions and project information are available in the [documentation](documentation/) directory.
+
+- [Project Overview](documentation/project-overview.md)
+- [Deployment Guide](documentation/deployment-guide.md)
+- [Installation Guide](documentation/installation-guide.md)
+- [Troubleshooting Guide](documentation/troubleshooting.md)
 
 ## Screenshots
 
@@ -66,18 +74,27 @@ Information about the AWS resources used in this project is available in the [in
 
 - Cloud Infrastructure Deployment
 - AWS EC2 and RDS
+- VPC and Network Configuration
 - Linux System Administration
 - Apache Web Server Configuration
-- PHP Configuration
-- Database Connectivity
+- PHP Installation and Configuration
+- MySQL Database Connectivity
 - Network Security Fundamentals
+- Web Application Deployment
 - Technical Documentation
 
 ## Disclaimer
 
-This project was developed for educational and portfolio purposes. Sensitive credentials, private keys, and confidential infrastructure information should never be committed to this repository.
+This project was developed for educational and portfolio purposes. It documents a practical cloud deployment exercise and should not be considered a fully production-hardened environment.
+
+Sensitive credentials, private keys, database passwords, access tokens, and confidential information must never be committed to this repository.
+
+Production deployments should include additional security controls, HTTPS, monitoring, backups, and appropriate access restrictions.
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ## Author
 
 Cybersecurity and Cloud Engineering Enthusiast
-
