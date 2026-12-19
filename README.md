@@ -87,8 +87,6 @@ Information about the AWS resources used in this project is available in the [in
 
 This project was developed for educational and portfolio purposes. It documents a practical cloud deployment exercise and should not be considered a fully production-hardened environment.
 
-Sensitive credentials, private keys, database passwords, access tokens, and confidential information must never be committed to this repository.
-
 Production deployments should include additional security controls, HTTPS, monitoring, backups, and appropriate access restrictions.
 
 ## License
